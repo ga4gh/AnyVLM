@@ -7,7 +7,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = "anyvlm"
-author = "GenomicMedLab"
+author = "ga4gh"
 html_title = "AnyVLM"
 
 import datetime
@@ -67,7 +67,7 @@ def linkcode_resolve(domain, info):
     if not info["module"]:
         return None
     filename = info["module"].replace(".", "/")
-    return f"https://github.com/genomicmedlab/anyvlm/blob/main/src/{filename}.py"
+    return f"https://github.com/ga4gh/anyvlm/blob/main/src/{filename}.py"
 
 
 # -- code block style --------------------------------------------------------

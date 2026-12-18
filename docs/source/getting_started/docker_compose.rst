@@ -21,7 +21,7 @@ Clone the AnyVLM repository (optionally switching to a release tag), and enter t
 
 .. code-block:: console
 
-   % git clone https://github.com/genomicmedlab/anyvlm
+   % git clone https://github.com/ga4gh/anyvlm
    % cd anyvlm
 
 Create all required volumes:

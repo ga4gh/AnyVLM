@@ -186,7 +186,7 @@ app = FastAPI(
     openapi_url=f"{API_PREFIX}/openapi.json",
     license_info={
         "name": "Apache 2.0",
-        "url": "https://github.com/genomicmedlab/anyvlm/blob/main/LICENSE",
+        "url": "https://github.com/ga4gh/anyvlm/blob/main/LICENSE",
     },
     contact={
         "name": "Alex H. Wagner",

@@ -13,15 +13,15 @@ This service is designed for rare disease variant frequency tracking in genomic 
 
 ## Information
 
-[![rtd](https://img.shields.io/badge/docs-readthedocs-green.svg)](http://anyvlm.readthedocs.io/) [![changelog](https://img.shields.io/badge/docs-changelog-green.svg)](https://anyvlm.readthedocs.io/en/latest/changelog.html) [![GitHub license](https://img.shields.io/github/license/genomicmedlab/anyvlm.svg)](https://github.com/genomicmedlab/anyvlm/blob/main/LICENSE) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18249699-blue)](https://doi.org/10.5281/zenodo.18249699)
+[![rtd](https://img.shields.io/badge/docs-readthedocs-green.svg)](http://anyvlm.readthedocs.io/) [![changelog](https://img.shields.io/badge/docs-changelog-green.svg)](https://anyvlm.readthedocs.io/en/latest/changelog.html) [![GitHub license](https://img.shields.io/github/license/ga4gh/anyvlm.svg)](https://github.com/ga4gh/anyvlm/blob/main/LICENSE) [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18249699-blue)](https://doi.org/10.5281/zenodo.18249699)
 
 ## Latest Release
 
-[![GitHub tag](https://img.shields.io/github/tag/genomicmedlab/anyvlm.svg)](https://github.com/genomicmedlab/anyvlm) [![pypi_rel](https://img.shields.io/pypi/v/genomicmedlab.anyvlm.svg)](https://pypi.org/project/genomicmedlab.anyvlm/)
+[![GitHub tag](https://img.shields.io/github/tag/ga4gh/anyvlm.svg)](https://github.com/ga4gh/anyvlm)
 
 ## Development
 
-[![action status](https://github.com/genomicmedlab/anyvlm/actions/workflows/python-package.yml/badge.svg)](https://github.com/genomicmedlab/anyvlm/actions/workflows/python-cqa.yml) [![issues](https://img.shields.io/github/issues-raw/genomicmedlab/anyvlm.svg)](https://github.com/genomicmedlab/anyvlm/issues) [![GitHub Open Pull Requests](https://img.shields.io/github/issues-pr/genomicmedlab/anyvlm.svg)](https://github.com/genomicmedlab/anyvlm/pull/) [![GitHub Contributors](https://img.shields.io/github/contributors/genomicmedlab/anyvlm.svg)](https://github.com/genomicmedlab/anyvlm/graphs/contributors/) [![GitHub stars](https://img.shields.io/github/stars/genomicmedlab/anyvlm.svg?style=social&label=Stars)](https://github.com/genomicmedlab/anyvlm/stargazers) [![GitHub forks](https://img.shields.io/github/forks/genomicmedlab/anyvlm.svg?style=social&label=Forks)](https://github.com/genomicmedlab/anyvlm/forks)
+[![action status](https://github.com/ga4gh/anyvlm/actions/workflows/python-package.yaml/badge.svg)](https://github.com/ga4gh/anyvlm/actions/workflows/python-package.yaml) [![issues](https://img.shields.io/github/issues-raw/ga4gh/anyvlm.svg)](https://github.com/ga4gh/anyvlm/issues) [![GitHub Open Pull Requests](https://img.shields.io/github/issues-pr/ga4gh/anyvlm.svg)](https://github.com/ga4gh/anyvlm/pull/) [![GitHub Contributors](https://img.shields.io/github/contributors/ga4gh/anyvlm.svg)](https://github.com/ga4gh/anyvlm/graphs/contributors/) [![GitHub stars](https://img.shields.io/github/stars/ga4gh/anyvlm.svg?style=social&label=Stars)](https://github.com/ga4gh/anyvlm/stargazers) [![GitHub forks](https://img.shields.io/github/forks/ga4gh/anyvlm.svg?style=social&label=Forks)](https://github.com/ga4gh/anyvlm/forks)
 
 ## Installation
 
@@ -52,4 +52,4 @@ See the [usage](https://anyvlm.readthedocs.org/en/stable/usage.html) page in the
 
 ## Feedback and contributing
 
-We welcome [bug reports](https://github.com/genomicmedlab/anyvlm/issues/new?template=bug-report.md), [feature requests](https://github.com/genomicmedlab/anyvlm/issues/new?template=feature-request.md), and code contributions from users and interested collaborators. The [documentation](https://anyvlm.readthedocs.io/en/latest/contributing.html) contains guidance for submitting feedback and contributing new code.
+We welcome [bug reports](https://github.com/ga4gh/anyvlm/issues/new?template=bug-report.md), [feature requests](https://github.com/ga4gh/anyvlm/issues/new?template=feature-request.md), and code contributions from users and interested collaborators. The [documentation](https://anyvlm.readthedocs.io/en/latest/contributing.html) contains guidance for submitting feedback and contributing new code.
