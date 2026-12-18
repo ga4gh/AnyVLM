@@ -31,7 +31,7 @@ ga4gh-vrs==2.3.0
 h11==0.16.0
 hgvs==1.5.6
 humanfriendly==10.0
-idna==3.11
+idna==3.15
 importlib-metadata==8.7.1
 importlib-resources==6.5.2
 ipython==8.38.0
