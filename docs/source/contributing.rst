@@ -8,7 +8,7 @@ Clone and enter the repo, use the ``devready`` Makefile target to set up a virtu
 
 .. code-block:: shell
 
-    git clone https://github.com/genomicmedlab/anyvlm.git
+    git clone https://github.com/ga4gh/anyvlm.git
     cd anyvlm
     make devready
     source venv/3.11/bin/activate

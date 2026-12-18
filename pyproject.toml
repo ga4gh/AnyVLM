@@ -61,11 +61,11 @@ docs = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/genomicmedlab/anyvlm"
-Documentation = "https://github.com/genomicmedlab/anyvlm/"
-Changelog = "https://github.com/genomicmedlab/anyvlm/releases"
-Source = "https://github.com/genomicmedlab/anyvlm/"
-"Bug Tracker" = "https://github.com/genomicmedlab/anyvlm/issues"
+Homepage = "https://github.com/ga4gh/anyvlm"
+Documentation = "https://github.com/ga4gh/anyvlm/"
+Changelog = "https://github.com/ga4gh/anyvlm/releases"
+Source = "https://github.com/ga4gh/anyvlm/"
+"Bug Tracker" = "https://github.com/ga4gh/anyvlm/issues"
 
 [project.scripts]
 anyvlm = "anyvlm.cli:_cli"

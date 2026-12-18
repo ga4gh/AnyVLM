@@ -36,7 +36,7 @@ class JWTValidator:
                 issuer=VLM_NETWORK_ROOT_URL,
                 audience=VLM_NETWORK_AUDIENCE_URL,
                 options={
-                    "verify_signature": False,  # See PR comment for more details: https://github.com/GenomicMedLab/AnyVLM/pull/120
+                    "verify_signature": False,  # See PR comment for more details: https://github.com/ga4gh/AnyVLM/pull/120
                     "verify_iss": True,
                     "verify_exp": True,
                     "verify_aud": True,

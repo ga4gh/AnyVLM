@@ -1,6 +1,6 @@
 FROM python:3.12-slim AS build
 
-LABEL org.opencontainers.image.source=https://github.com/genomicmedlab/anyvlm
+LABEL org.opencontainers.image.source=https://github.com/ga4gh/anyvlm
 LABEL org.opencontainers.image.description="AnyVLM container image"
 LABEL org.opencontainers.image.licenses=Apache-2.0
 

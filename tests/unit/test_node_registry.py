@@ -120,7 +120,7 @@ def test_registry_excludes_self_when_other_nodes_exist(
             },
             {
                 "client_id": self_vlm_client_id,
-                "name": "GenomicMedLabs' AnyVLM instance",
+                "name": "ga4ghs' AnyVLM instance",
             },
         ]
     )
@@ -148,7 +148,7 @@ def test_registry_returns_empty_list_when_only_self_exists(
         data=[
             {
                 "client_id": self_vlm_client_id,
-                "name": "GenomicMedLabs' AnyVLM instance",
+                "name": "ga4ghs' AnyVLM instance",
             },
         ]
     )

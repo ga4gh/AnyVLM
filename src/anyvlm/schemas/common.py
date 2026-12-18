@@ -57,8 +57,8 @@ class ServiceInfo(BaseModel):
     contactUrl: Literal["Alex.Wagner@nationwidechildrens.org"] = (  # noqa: N815
         "Alex.Wagner@nationwidechildrens.org"
     )
-    documentationUrl: Literal["https://github.com/genomicmedlab/anyvlm"] = (  # noqa: N815
-        "https://github.com/genomicmedlab/anyvlm"
+    documentationUrl: Literal["https://github.com/ga4gh/anyvlm"] = (  # noqa: N815
+        "https://github.com/ga4gh/anyvlm"
     )
     createdAt: Literal["2025-06-01T00:00:00Z"] = "2025-06-01T00:00:00Z"  # noqa: N815
     updatedAt: Literal["2025-06-01T00:00:00Z"] = "2025-06-01T00:00:00Z"  # noqa: N815
